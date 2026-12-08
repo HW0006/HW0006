@@ -37,5 +37,6 @@ Full projects live in private repos; public showcases above share the summary, r
 
 ## Elsewhere
 
-- 🌐 [heidiwangwork.com](https://heidiwangwork.com)
-- 📄 [Portfolio](https://hw0006.github.io)
+- 🌐 [heidiwangwork.com](https://heidi-wang-portfolio.netlify.app/)
+- 🏕️ ([hi](https://x.com/heidixwang)
+  
