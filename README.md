@@ -40,3 +40,7 @@ Full projects live in private repos; public showcases above share the summary, r
 - 🌐 [[Personal Web](https://heidi-wang-portfolio.netlify.app/)]
 - 🏕️ ([Hi;)](https://x.com/heidixwang)
   
+
+---
+
+© 2026 Han Yu (Heidi) Wang · First published 2026-12-07 · License: CC BY 4.0 (see [LICENSE](LICENSE))
