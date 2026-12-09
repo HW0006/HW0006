@@ -1,6 +1,6 @@
 # Hi, I'm Heidi Wang 👋
 
-**RN-turned-ML-engineer building the unglamorous infrastructure that makes AI safe in the real world: CUDA kernels, distributed-training debuggers, and clinical AI evals.**
+**Registered nurse building the unglamorous infrastructure that makes AI safe in the real world: CUDA kernels, distributed-training debuggers, and clinical AI evals.**
 
 BSN + Taiwan RN · E.E. background · based in San Jose, CA
 
@@ -18,7 +18,7 @@ BSN + Taiwan RN · E.E. background · based in San Jose, CA
 **AI evals & safety**
 - Hospital policy assistant — SFT + RLHF/DPO fine-tune of a small LLM (loss 0.617 → 0.346)
 - Pairwise LLM judge with position-swap to catch order bias
-- Clinical + physical-world safety evals, including a 15mm z-axis drift study in surgical robotics
+- Clinical + physical-world safety evals, including a z-axis depth-drift study with real surgical instruments (10–15 mm error at a 30° tilt)
 
 **Clinical AI**
 - RAG over real CMS hospital rules (42 CFR 482) and OSHA safety rules
