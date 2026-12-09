@@ -38,5 +38,5 @@ Full projects live in private repos; public showcases above share the summary, r
 ## Elsewhere
 
 - 🌐 [(https://heidi-wang-portfolio.netlify.app/)]
-- 🏕️ ([hi](https://x.com/heidixwang)
+- 🏕️ ([hi;)](https://x.com/heidixwang)]
   
