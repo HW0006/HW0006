@@ -10,7 +10,7 @@ BSN + Taiwan RN · E.E. background · based in San Jose, CA
 |---|---|---|
 | [Workload Validation Loop](https://github.com/HW0006/workload-validation-loop-showcase) | [▶ Real run (2:32)](https://drive.google.com/file/d/11Tm5bqkH4M3cnZpaPzrSLGBO9NbfQCn1/view) | Finds the commit that broke training code, proves the fix, escalates noise to a person · 找出弄壞訓練程式的提交、證明修正有效、把雜訊交給人判斷 |
 | [fast-lane-eval](https://github.com/HW0006/fast-lane-eval-showcase) | [▶ Demo (0:49)](https://drive.google.com/file/d/1frk_CkfkkzKEc9c60ZKLb9tou8aR5eJa/view) | Blocks a planted sycophantic model update; passes the real one · 擋下故意埋入的討好型模型更新，放行真實的更新 |
-| [Triage ATS](https://github.com/HW0006/triage-ats-showcase) | [▶ Demo (0:31)](https://drive.google.com/file/d/1E5gd8b4Cdxld3B4WyxfjV3K5flN3EzHS/view) | Ranks resumes with a reason for every score, searches in English and Chinese · 排序履歷並說明每個分數的理由，可中英文搜尋 |
+| [Triage ATS](https://github.com/HW0006/triage-ats-showcase) | [▶ Demo (0:31)](https://drive.google.com/file/d/19qalNSTP625iqxhaDXx6KbR9LV-iI1FB/view) | Ranks resumes with a reason for every score, searches in English and Chinese · 排序履歷並說明每個分數的理由，可中英文搜尋 |
 | [Code RL Reward Server](https://github.com/HW0006/code-rl-reward-server-showcase) | [▶ Live dashboard](https://drive.google.com/file/d/1ECNVgyxZT0ykt5j-YNCaEQap3xUKNPer/view) | Stays fast under twice its capacity by turning extra work away · 在兩倍負載下拒絕多餘工作，保持速度 |
 
 [![fast-lane-eval blocking a planted sycophantic update](https://github.com/HW0006/fast-lane-eval-showcase/raw/main/images/demo.gif)](https://drive.google.com/file/d/1frk_CkfkkzKEc9c60ZKLb9tou8aR5eJa/view)
