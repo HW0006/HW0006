@@ -12,8 +12,16 @@ BSN + Taiwan RN · E.E. background · based in San Jose, CA
 | [fast-lane-eval](https://github.com/HW0006/fast-lane-eval-showcase) | [▶ Demo (0:49)](https://drive.google.com/file/d/1frk_CkfkkzKEc9c60ZKLb9tou8aR5eJa/view) | Blocks a planted sycophantic model update; passes the real one · 擋下故意埋入的討好型模型更新，放行真實的更新 |
 | [Triage ATS](https://github.com/HW0006/triage-ats-showcase) | [▶ Demo (0:31)](https://drive.google.com/file/d/19qalNSTP625iqxhaDXx6KbR9LV-iI1FB/view) | Ranks resumes with a reason for every score, searches in English and Chinese · 排序履歷並說明每個分數的理由，可中英文搜尋 |
 | [Code RL Reward Server](https://github.com/HW0006/code-rl-reward-server-showcase) | [▶ Live dashboard](https://drive.google.com/file/d/1ECNVgyxZT0ykt5j-YNCaEQap3xUKNPer/view) | Stays fast under twice its capacity by turning extra work away · 在兩倍負載下拒絕多餘工作，保持速度 |
+| Flotilla (crash-proof job scheduler · 不怕當機的工作排程器; code private · 程式碼不公開) | [▶ Chaos test (1:13)](https://drive.google.com/file/d/1CuHwvAiTQ5f7hYkFlN_VVJ_tfkbUYpCO/view) | Breaks itself on purpose 75 times across 20 runs; every check still passes, and a frozen lead server is replaced in about half a second · 在 20 次測試中刻意讓它當機或凍結 75 次，每項檢查仍然通過，凍結的主伺服器約半秒內被取代 |
+| Bedside Check (patient chatbot with a safety net · 有安全網的病人聊天機器人) | [▶ Demo (2:30)](https://drive.google.com/file/d/18vAtmOM1prexDrZyzYrdsOScNh4QqJ8a/view) | Answers in English or Chinese with official sources, then runs an 18-message exam that scores the AI alone and with a safety net that rewrites unsafe answers · 用中英文回答並附官方資料來源，再跑 18 則訊息的考試，比較 AI 單獨作答和加上會改寫危險回答的安全網後的分數 |
 
 [![fast-lane-eval blocking a planted sycophantic update](https://github.com/HW0006/fast-lane-eval-showcase/raw/main/images/demo.gif)](https://drive.google.com/file/d/1frk_CkfkkzKEc9c60ZKLb9tou8aR5eJa/view)
+
+[![Flotilla chaos test: crashes and freezes on purpose, every check still passes](images/flotilla-demo.gif)](https://drive.google.com/file/d/1CuHwvAiTQ5f7hYkFlN_VVJ_tfkbUYpCO/view)
+
+<a href="https://drive.google.com/file/d/18vAtmOM1prexDrZyzYrdsOScNh4QqJ8a/view"><img src="images/bedside-demo.gif" width="260" alt="Bedside Check: a patient chat in English, then the safety exam running"></a>
+
+Click any preview to watch the full video · 點任一預覽圖觀看完整影片
 
 ## What I build
 
