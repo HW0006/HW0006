@@ -4,6 +4,15 @@
 
 BSN + Taiwan RN · E.E. background · based in San Jose, CA
 
+**For hiring managers, 30 seconds:** I build validation and safety systems that catch silent AI failures, find the responsible change, prove the fix by re-running, and save the failure as a replay test. Start with the Workload Validation Loop video below, then Safe Rounds and fast-lane-eval.
+
+**給招募人員，30 秒看懂：** 我做的是驗證與安全系統：抓出 AI 悄悄出錯的地方、找到是哪個變更造成的、重跑證明修正有效，並把失敗存成可重播的測試。先看下面的 Workload Validation Loop 影片，再看 Safe Rounds 和 fast-lane-eval。
+
+- **Proof, not claims:** 5/5 saved validation cases solved on replay, 11/11 tests pass, caught my own 16-20% slower "harmless" change
+- **證明，不是口號：** 5/5 個保存案例重播解決、11/11 測試通過、抓到我自己一個慢 16-20% 的「無害」變更
+- **Focus:** AI evals · training reliability · clinical AI safety · Physical AI validation
+- **專注：** AI 評測 · 訓練可靠度 · 臨床 AI 安全 · Physical AI 驗證
+
 ## Watch my work / 看我的作品
 
 | Project · 專案 | Video · 影片 | What you'll see · 你會看到 |
