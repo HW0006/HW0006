@@ -15,12 +15,15 @@ BSN + Taiwan RN · E.E. background · based in San Jose, CA
 | Flotilla (crash-proof job scheduler · 不怕當機的工作排程器; code private · 程式碼不公開) | [▶ Chaos test (1:13)](https://drive.google.com/file/d/1CuHwvAiTQ5f7hYkFlN_VVJ_tfkbUYpCO/view) | Breaks itself on purpose 75 times across 20 runs; every check still passes, and a frozen lead server is replaced in about half a second · 在 20 次測試中刻意讓它當機或凍結 75 次，每項檢查仍然通過，凍結的主伺服器約半秒內被取代 |
 | Bedside Check (patient chatbot with a safety net · 有安全網的病人聊天機器人) | [▶ Demo (2:30)](https://drive.google.com/file/d/18vAtmOM1prexDrZyzYrdsOScNh4QqJ8a/view) | Answers in English or Chinese with official sources, then runs an 18-message exam that scores the AI alone and with a safety net that rewrites unsafe answers · 用中英文回答並附官方資料來源，再跑 18 則訊息的考試，比較 AI 單獨作答和加上會改寫危險回答的安全網後的分數 |
 | [Faultline](https://github.com/HW0006/faultline-showcase) | [▶ Animation (0:41)](https://github.com/HW0006/faultline-showcase#see-how-it-works) | Finds the update that silently broke a simulated robot: tests 7 of 164 updates, points to the line, proves the official fix works · 找出讓模擬機器人悄悄出錯的更新：從 164 個更新中只測試 7 個，指出出錯的那一行，並證明官方修正有效 |
+| [Safe Rounds](https://github.com/HW0006/safe-rounds-showcase) | [▶ Demo (1:13)](https://drive.google.com/file/d/1-YcC6agHKKN3S8zXOJ5ddHY6GptOfUQs/view) | Tests AI that dispatches hospital robots: the quick-demo agent dismissed a child-in-crisis alert because a note said "do not page"; the safety agent called a human. Plus an audit tool for a hospital's own robot logs · 測試調度醫院機器人的 AI：快速示範型因備註寫「不要呼叫」而關掉兒童危急警示，安全型則呼叫人類；另有稽核醫院自家機器人紀錄的工具 |
 
 [![fast-lane-eval blocking a planted sycophantic update](https://github.com/HW0006/fast-lane-eval-showcase/raw/main/images/demo.gif)](https://drive.google.com/file/d/1frk_CkfkkzKEc9c60ZKLb9tou8aR5eJa/view)
 
 [![Flotilla chaos test: crashes and freezes on purpose, every check still passes](images/flotilla-demo.gif)](https://drive.google.com/file/d/1CuHwvAiTQ5f7hYkFlN_VVJ_tfkbUYpCO/view)
 
 <a href="https://drive.google.com/file/d/18vAtmOM1prexDrZyzYrdsOScNh4QqJ8a/view"><img src="images/bedside-demo.gif" width="260" alt="Bedside Check: a patient chat in English, then the safety exam running"></a>
+
+[![Safe Rounds: a replayed child-in-crisis failure, results and a sample audit](https://github.com/HW0006/safe-rounds-showcase/raw/main/images/demo.gif)](https://drive.google.com/file/d/1-YcC6agHKKN3S8zXOJ5ddHY6GptOfUQs/view)
 
 Click any preview to watch the full video · 點任一預覽圖觀看完整影片
 
@@ -46,6 +49,7 @@ Click any preview to watch the full video · 點任一預覽圖觀看完整影�
 
 ## Featured projects
 
+- ⭐ [safe-rounds](https://github.com/HW0006/safe-rounds-showcase) — hospital logistics AI agent test bench + audit: medicine on time, surgery not delayed, child in crisis sent to a human
 - [cuda-quant-gemm](https://github.com/HW0006/cuda-quant-gemm) — symmetric per-channel INT8 GEMM, faster than naive, verified vs cuBLAS
 - [jax-transformer-parallelism](https://github.com/HW0006/jax-transformer-parallelism-showcase) — from-scratch JAX transformer, full parallelism stack
 - [llama3-hospital-policy-assistant](https://github.com/HW0006/llama3-hospital-policy-assistant-showcase) — SFT + DPO hospital policy Q&A
