@@ -24,9 +24,12 @@ BSN + Taiwan RN · E.E. background · based in San Jose, CA
 | [Triage ATS](https://github.com/HW0006/triage-ats-showcase) | [▶ Demo (0:31)](https://drive.google.com/file/d/19qalNSTP625iqxhaDXx6KbR9LV-iI1FB/view) | Ranks resumes with a reason for every score, searches in English and Chinese · 排序履歷並說明每個分數的理由，可中英文搜尋 |
 | [Code RL Reward Server](https://github.com/HW0006/code-rl-reward-server-showcase) | [▶ Live dashboard](https://drive.google.com/file/d/1ECNVgyxZT0ykt5j-YNCaEQap3xUKNPer/view) | Stays fast under twice its capacity by turning extra work away · 在兩倍負載下拒絕多餘工作，保持速度 |
 | Flotilla (crash-proof job scheduler · 不怕當機的工作排程器; code private · 程式碼不公開) | [▶ Chaos test (1:13)](https://drive.google.com/file/d/1CuHwvAiTQ5f7hYkFlN_VVJ_tfkbUYpCO/view) | Breaks itself on purpose 75 times across 20 runs; every check still passes, and a frozen lead server is replaced in about half a second · 在 20 次測試中刻意讓它當機或凍結 75 次，每項檢查仍然通過，凍結的主伺服器約半秒內被取代 |
-| Bedside Check (patient chatbot with a safety net · 有安全網的病人聊天機器人) | [▶ Demo](https://drive.google.com/file/d/1Ths6aXfnh6Dl22VTTD00jlhftNPwSuZM/view) | Answers in English or Chinese with official sources, then runs an 18-message exam that scores the AI alone and with a safety net that rewrites unsafe answers · 用中英文回答並附官方資料來源，再跑 18 則訊息的考試，比較 AI 單獨作答和加上會改寫危險回答的安全網後的分數 |
+| Bedside Check example (patient chatbot safety example, not claimed as my build · 病人聊天機器人安全範例，不宣稱是我建的) | [▶ Demo](https://drive.google.com/file/d/1Ths6aXfnh6Dl22VTTD00jlhftNPwSuZM/view) | Answers in English or Chinese with official sources, then runs an 18-message exam that scores the AI alone and with a safety net that rewrites unsafe answers · 用中英文回答並附官方資料來源，再跑 18 則訊息的考試，比較 AI 單獨作答和加上會改寫危險回答的安全網後的分數 |
 | [Faultline](https://github.com/HW0006/faultline-showcase) | [▶ Animation (0:41)](https://github.com/HW0006/faultline-showcase#see-how-it-works) | Finds the update that silently broke a simulated robot: tests 7 of 164 updates, points to the line, proves the official fix works · 找出讓模擬機器人悄悄出錯的更新：從 164 個更新中只測試 7 個，指出出錯的那一行，並證明官方修正有效 |
 | [Safe Rounds](https://github.com/HW0006/safe-rounds-showcase) | [▶ Demo (1:13)](https://drive.google.com/file/d/1-YcC6agHKKN3S8zXOJ5ddHY6GptOfUQs/view) | Tests AI that dispatches hospital robots: the quick-demo agent dismissed a child-in-crisis alert because a note said "do not page"; the safety agent called a human. Plus an audit tool for a hospital's own robot logs · 測試調度醫院機器人的 AI：快速示範型因備註寫「不要呼叫」而關掉兒童危急警示，安全型則呼叫人類；另有稽核醫院自家機器人紀錄的工具 |
+| [Seen-Not-Sent](https://github.com/HW0006/seen-not-sent-showcase) | [Showcase](https://github.com/HW0006/seen-not-sent-showcase) | Canary tests for endpoint leakage: private data must not appear in screenshots, tool calls, logs, memory, or summaries · 端點外洩金絲雀測試：私人資料不能出現在截圖、工具呼叫、紀錄、記憶或摘要 |
+| [Imagination Gap](https://github.com/HW0006/imagination-gap-showcase) | [Showcase](https://github.com/HW0006/imagination-gap-showcase) | Care robot world model safety: 600 simulation runs, doubt gate and reality check reduce unsafe actions, with false alarm limits stated · 照護機器人世界模型安全：600 次模擬，懷疑閘門和現實檢查降低不安全動作，並寫明誤報限制 |
+| [Tiny Escalation](https://github.com/HW0006/tiny-escalation-showcase) | [Showcase](https://github.com/HW0006/tiny-escalation-showcase) | Summary only test bench for missed baby danger alerts, invented cases, not clinical validation · 嬰兒危險警報漏報測試台摘要，案例為虛構，不是臨床驗證 |
 | [Ring Resonator (chip design · 晶片設計)](https://github.com/HW0006/ring-resonator-showcase) | [🖼 Layout + spectrum](https://github.com/HW0006/ring-resonator-showcase#english) | A silicon photonics chip design: a tiny ring beside a light guide, drawn as a real chip layout and simulated to see which colours of light it traps; the simulation matches textbook theory closely (simulation only, nothing fabricated) · 矽光子晶片設計：光導旁的小環，畫成真正的晶片佈局並模擬它會抓住哪些顏色的光；模擬和課本理論高度吻合（只有模擬，未實際製作） |
 
 [![fast-lane-eval blocking a planted sycophantic update](https://github.com/HW0006/fast-lane-eval-showcase/raw/main/images/demo.gif)](https://drive.google.com/file/d/1frk_CkfkkzKEc9c60ZKLb9tou8aR5eJa/view)
@@ -35,7 +38,7 @@ BSN + Taiwan RN · E.E. background · based in San Jose, CA
 
 <a href="https://drive.google.com/file/d/1Ths6aXfnh6Dl22VTTD00jlhftNPwSuZM/view"><img src="images/bedside-demo.gif" width="260" alt="Bedside Check: a patient chat in English, then the safety exam running"></a>
 
-[![Safe Rounds: a replayed child-in-crisis failure, results and a sample audit](https://github.com/HW0006/safe-rounds-showcase/raw/main/images/demo.gif)](https://drive.google.com/file/d/1-YcC6agHKKN3S8zXOJ5ddHY6GptOfUQs/view)
+[Safe Rounds demo (1:13)](https://drive.google.com/file/d/1-YcC6agHKKN3S8zXOJ5ddHY6GptOfUQs/view)
 
 Click any preview to watch the full video · 點任一預覽圖觀看完整影片
 
@@ -62,7 +65,7 @@ Click any preview to watch the full video · 點任一預覽圖觀看完整影�
 ## Featured projects
 
 - ⭐ [safe-rounds](https://github.com/HW0006/safe-rounds-showcase) — hospital logistics AI agent test bench + audit: medicine on time, surgery not delayed, child in crisis sent to a human
-- [cuda-quant-gemm](https://github.com/HW0006/cuda-quant-gemm) — symmetric per-channel INT8 GEMM, faster than naive, verified vs cuBLAS
+- [cuda-quant-gemm](https://github.com/HW0006/cuda-quant-gemm-showcase) — symmetric per-channel INT8 GEMM, faster than naive, verified vs cuBLAS
 - [jax-transformer-parallelism](https://github.com/HW0006/jax-transformer-parallelism-showcase) — from-scratch JAX transformer, full parallelism stack
 - [llama3-hospital-policy-assistant](https://github.com/HW0006/llama3-hospital-policy-assistant-showcase) — SFT + DPO hospital policy Q&A
 - [ddp-doctor](https://github.com/HW0006/ddp-doctor-showcase) — distributed training debugger
