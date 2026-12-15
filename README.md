@@ -1,6 +1,8 @@
 # Hi, I'm Heidi Wang 👋
 
-**Registered nurse building the unglamorous infrastructure that makes AI safe in the real world: CUDA kernels, distributed-training debuggers, and clinical AI evals.**
+**Registered nurse building the unglamorous infrastructure that makes AI safe in the real world: CUDA kernels, distributed-training debuggers, clinical AI evals, and silicon photonics chip design.**
+
+**護理師，打造讓 AI 在真實世界安全運作的基礎建設：CUDA kernel、分散式訓練除錯工具、臨床 AI 評測，以及矽光子晶片設計。**
 
 BSN + Taiwan RN · E.E. background · based in San Jose, CA
 
@@ -10,8 +12,8 @@ BSN + Taiwan RN · E.E. background · based in San Jose, CA
 
 - **Proof, not claims:** 5/5 saved validation cases solved on replay, 11/11 tests pass, caught my own 16-20% slower "harmless" change
 - **證明，不是口號：** 5/5 個保存案例重播解決、11/11 測試通過、抓到我自己一個慢 16-20% 的「無害」變更
-- **Focus:** AI evals · training reliability · clinical AI safety · Physical AI validation
-- **專注：** AI 評測 · 訓練可靠度 · 臨床 AI 安全 · Physical AI 驗證
+- **Focus:** AI evals · training reliability · clinical AI safety · Physical AI validation · chip design (silicon photonics)
+- **專注：** AI 評測 · 訓練可靠度 · 臨床 AI 安全 · Physical AI 驗證 · 晶片設計（矽光子）
 
 ## Watch my work / 看我的作品
 
