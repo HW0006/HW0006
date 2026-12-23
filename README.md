@@ -81,7 +81,7 @@ Full projects live in private repos; public showcases above share the summary, r
 
 ## Elsewhere
 
-- 🌐 [[Personal Web](https://heidi-wang-portfolio.netlify.app/)]
+- 🌐 [[Personal Web](https://heidi-w.netlify.app/)]
 - 🏕️ ([Hi;)](https://x.com/heidixwang)
   
 
