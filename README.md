@@ -1,5 +1,9 @@
 # Hi, I'm Heidi Wang 👋
 
+<a href="el-sol/el%20sol.mp4"><img src="el-sol/sun.png" width="180" alt="el sol: a golden sun with straight and wavy rays, drawn with Python"></a>
+
+**[▶ el sol](el-sol/el%20sol.mp4)** · A sun drawn with Python, for no reason · 用 Python 畫的太陽，沒有為什麼 · © 2026-12-23 Heidi Wang
+
 **Registered nurse building the unglamorous infrastructure that makes AI safe in the real world: CUDA kernels, distributed-training debuggers, clinical AI evals, and silicon photonics chip design.**
 
 **護理師，打造讓 AI 在真實世界安全運作的基礎建設：CUDA kernel、分散式訓練除錯工具、臨床 AI 評測，以及矽光子晶片設計。**
