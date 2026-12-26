@@ -79,6 +79,10 @@ Click any preview to watch the full video · 點任一預覽圖觀看完整影�
 
 Full projects live in private repos; public showcases above share the summary, results, and limits — no code.
 
+## Hardware
+
+- [PCB hardware](https://drive.google.com/file/d/1_78VXGTsXhASJWrDdxEoPMYB_juTZak4/view?usp=drivesdk)
+
 ## Elsewhere
 
 - 🌐 [[Personal Web](https://heidi-w.netlify.app/)]
