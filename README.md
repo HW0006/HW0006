@@ -1,5 +1,7 @@
 # Hi, I'm Heidi Wang 👋
 
+📌 **Hardware:** [PCB hardware](https://drive.google.com/file/d/1_78VXGTsXhASJWrDdxEoPMYB_juTZak4/view?usp=drivesdk)
+
 <a href="el-sol/el%20sol.mp4"><img src="el-sol/sun.png" width="180" alt="el sol: a golden sun with straight and wavy rays, drawn with Python"></a>
 
 **[▶ el sol](el-sol/el%20sol.mp4)** · A sun drawn with Python, for no reason · 用 Python 畫的太陽，沒有為什麼 · © 2026-12-23 Heidi Wang
