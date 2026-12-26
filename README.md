@@ -85,6 +85,8 @@ Full projects live in private repos; public showcases above share the summary, r
 
 - [PCB hardware](https://drive.google.com/file/d/1_78VXGTsXhASJWrDdxEoPMYB_juTZak4/view?usp=drivesdk)
 
+- 📄 [Google Doc](https://docs.google.com/document/d/1s8ryMOMTj-lYo0ADfm0PkTR3AV6qpYPwVgTfiXLN_YM/edit?tab=t.0)
+
 ## Elsewhere
 
 - 🌐 [[Personal Web](https://heidi-w.netlify.app/)]
