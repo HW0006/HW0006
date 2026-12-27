@@ -89,8 +89,7 @@ Full projects live in private repos; public showcases above share the summary, r
 
 - 📄 [Certification and everything that creates magic, made by me](https://docs.google.com/document/d/1s8ryMOMTj-lYo0ADfm0PkTR3AV6qpYPwVgTfiXLN_YM/edit?tab=t.0)
 
-- 🌐 [[Personal Web](https://heidi-w.netlify.app/)]
-- 🏕️ ([Hi;)](https://x.com/heidixwang)
+- 🌐 [Personal Web](https://heidi-w.netlify.app/) and 🏕️ [Hi;)](https://x.com/heidixwang)
   
 
 ---
