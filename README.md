@@ -1,5 +1,9 @@
 # Hi, I'm Heidi Wang 👋
 
+## ▶ [Think Typing video (0:37)](https://x.com/heidixwang/status/2137296350786244870) · [Try the web page](https://muse.ai/s/think-typing-kai-tou-zhuan-an-pe7xcaxhqxqxzxq7/OpfPD9b_h6ZArr_DpwrhGHNDQwavah2o-xdjpkXJshI)
+
+**Think Typing:** for people who cannot move or speak, a long blink over 0.7s chooses words. Camera stays on device, no video stored. · 為無法移動或說話的人設計：長眨眼超過 0.7 秒選字，相機在本機處理，不儲存影片。🤗
+
 📌 **Hardware:** [PCB hardware](https://drive.google.com/file/d/1_78VXGTsXhASJWrDdxEoPMYB_juTZak4/view?usp=drivesdk)
 
 <a href="el-sol/el%20sol.mp4"><img src="el-sol/sun.png" width="180" alt="el sol: a golden sun with straight and wavy rays, drawn with Python"></a>
@@ -25,7 +29,6 @@ BSN + Taiwan RN · E.E. background · based in San Jose, CA
 
 | Project · 專案 | Video · 影片 | What you'll see · 你會看到 |
 |---|---|---|
-| Think Typing communication skill · Think Typing 溝通技能 ([web page · 網頁](https://muse.ai/s/think-typing-kai-tou-zhuan-an-pe7xcaxhqxqxzxq7/OpfPD9b_h6ZArr_DpwrhGHNDQwavah2o-xdjpkXJshI)) | [▶ Video (0:37)](https://x.com/heidixwang/status/2137296350786244870) | For people who cannot move or speak: a long blink over 0.7s chooses words, camera stays on device, no video stored · 為無法移動或說話的人設計：長眨眼超過 0.7 秒選字，相機在本機處理，不儲存影片 |
 | [Workload Validation Loop](https://github.com/HW0006/workload-validation-loop-showcase) | [▶ Real run (2:32)](https://drive.google.com/file/d/11Tm5bqkH4M3cnZpaPzrSLGBO9NbfQCn1/view) | Finds the commit that broke training code, proves the fix, escalates noise to a person · 找出弄壞訓練程式的提交、證明修正有效、把雜訊交給人判斷 |
 | [fast-lane-eval](https://github.com/HW0006/fast-lane-eval-showcase) | [▶ Demo (0:49)](https://drive.google.com/file/d/1frk_CkfkkzKEc9c60ZKLb9tou8aR5eJa/view) | Blocks a planted sycophantic model update; passes the real one · 擋下故意埋入的討好型模型更新，放行真實的更新 |
 | [Triage ATS](https://github.com/HW0006/triage-ats-showcase) | [▶ Demo (0:31)](https://drive.google.com/file/d/19qalNSTP625iqxhaDXx6KbR9LV-iI1FB/view) | Ranks resumes with a reason for every score, searches in English and Chinese · 排序履歷並說明每個分數的理由，可中英文搜尋 |
