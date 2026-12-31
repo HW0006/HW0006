@@ -1,6 +1,6 @@
 # Hi, I'm Heidi Wang 👋
 
-## ▶ [Think Typing video (0:37)](https://x.com/heidixwang/status/2137296350786244870) · [Try the web page](https://muse.ai/s/think-typing-kai-tou-zhuan-an-pe7xcaxhqxqxzxq7/OpfPD9b_h6ZArr_DpwrhGHNDQwavah2o-xdjpkXJshI)
+## ▶ [Think Typing video (0:37)](https://hw0006.github.io/trusted-data-agent-showcase/videos/think-typing.mp4) · [Try the web page](https://muse.ai/s/think-typing-kai-tou-zhuan-an-pe7xcaxhqxqxzxq7/OpfPD9b_h6ZArr_DpwrhGHNDQwavah2o-xdjpkXJshI)
 
 **Think Typing:** for people who cannot move or speak, a long blink over 0.7s chooses words. Camera stays on device, no video stored. · 為無法移動或說話的人設計：長眨眼超過 0.7 秒選字，相機在本機處理，不儲存影片。🤗
 
