@@ -4,9 +4,9 @@
 
 **Think Typing:** for people who cannot move or speak, a long blink over 0.7s chooses words. Camera stays on device, no video stored. · 為無法移動或說話的人設計：長眨眼超過 0.7 秒選字，相機在本機處理，不儲存影片。🤗
 
-<a href="trusted-data-agent/trusted-data-agent.mp4"><img src="trusted-data-agent/preview.jpg" width="480" alt="Watch the video: a nurse asks a robot how many hours people watched in November"></a>
+<a href="https://hw0006.github.io/trusted-data-agent-showcase/trusted-data-agent.mp4"><img src="trusted-data-agent/preview.jpg" width="480" alt="Watch the video: a nurse asks a robot how many hours people watched in November"></a>
 
-**[▶ Trusted Data Agent (1:12)](trusted-data-agent/trusted-data-agent.mp4)** · [Showcase](https://hw0006.github.io/trusted-data-agent-showcase/) · An AI that answers data questions. With a notebook of what the words mean, it got 22 of 22 test questions right, up from 9. Small test, made-up data. · 回答數據問題的 AI：有了一本說明用詞意思的筆記，22 題測試全部答對，原本只對 9 題。小型測試，數據是虛構的。
+**[▶ Trusted Data Agent (1:12)](https://hw0006.github.io/trusted-data-agent-showcase/trusted-data-agent.mp4)** · [Showcase](https://hw0006.github.io/trusted-data-agent-showcase/) · An AI that answers data questions. With a notebook of what the words mean, it got 22 of 22 test questions right, up from 9. Small test, made-up data. · 回答數據問題的 AI：有了一本說明用詞意思的筆記，22 題測試全部答對，原本只對 9 題。小型測試，數據是虛構的。
 
 📌 **Hardware:** [PCB hardware](https://drive.google.com/file/d/1_78VXGTsXhASJWrDdxEoPMYB_juTZak4/view?usp=drivesdk)
 
